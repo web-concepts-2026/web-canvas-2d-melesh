@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>draw!!!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="interface">
+      <section class="modes">
+        <ul class="options">
+            <li class="option active" id="draw">
+                <span>Draw</span>
+            </li>
+            <li class="option" id="erase">
+                <span>Erase</span>
+            </li>
+            <li class="option" id="undo">
+                <span>Undo</span>
+            </li>
+            <li class="option" id="clear">
+                <span>Clear</span>
+            </li>
+            <li class="option" id="heart">
+                <span>Heart❤️</span>
+            </li>
+        </ul>
+      </section>
+      <section class="size">
+        <input type="range" id="size" min="1" max="30" value="5">
+      </section>
+      <section class="color">
+        <input type="color" value="#000000" name="" id="color-picker">
+      </section>
+      <section class="board">
+        <canvas></canvas>
+      </section>
+    </div>
+    <script src="script.js" defer></script>
+  </body>
+</html>
